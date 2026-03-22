@@ -353,5 +353,3 @@ Based on the annual report, the company's revenue grew from $148.5M...
 ✅ **Clean Answers**: Returns only the answer without source citations  
 ✅ **Error Handling**: Robust error handling with user-friendly messages  
 ✅ **Persistent Storage**: Vector store and cache survive bot restarts  
-
-This bot provides a complete RAG solution in under 500 lines of code, making it easy to understand, modify, and extend for your specific needs.
